@@ -1,0 +1,41 @@
+body,html{
+    font-size: 13px;
+    font-family: sans-serif;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    background:  hsl(212, 45%, 89%);
+}
+
+#Card{
+    width: 250px;
+    height: min-content;
+    background:hsl(0, 0%, 100%);
+    border-radius:5%;
+    padding: 5%;
+}
+#Card img{
+    width:100%;
+    object-fit: cover;
+    border-radius: 3%;
+    
+}
+#card-info{
+    padding: 2%;
+}
+#card-info{
+    font-size: 15px;
+    font-weight: 400;
+    color:hsl(216, 15%, 48%);
+}
+#heading{
+    font-size: 15px;
+    font-weight: 700;
+    color:hsl(218, 44%, 22%)
+}
+
+
+
